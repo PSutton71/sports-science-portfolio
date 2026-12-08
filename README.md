@@ -44,6 +44,11 @@ An automated, self-contained HTML report built from a daily athlete morning surv
 
 A dynamic browser-based athlete monitoring report built with R, HTML, CSS, JavaScript, and Chart.js. An R script reads Excel-based monthly, weekly, and schedule data, converts them into JSON, and injects them into an HTML template that displays interactive timelines, ROM comparisons, strength leaderboards, mobility trends, and schedule-linked monitoring visuals. This format is effective for coaches, athletes, stakeholders, or medical staff to support red-flagging athletes and continual monitoring in a dynamic yet simple format.
 
+### 9. Travel Readiness and Acclimatization Reports
+`09-travel-readiness-report`
+
+An automated R workflow that builds one-page athlete plans and a team report for each stage of an away trip: Prep, One week out, Travel day, Arrival, Game day, and Recovery. It joins sleep, wellness, MX3 saliva hydration, menstrual cycle, GPS warm-up heart rate, and CMJ data, then compares each athlete with her own baseline using z-scores. Around travel, it compares each athlete with the team's expected dip instead. For trips across 3 or more time zones, it estimates how far each athlete's body clock is shifted, factoring in chronotype and travel direction. From that it builds personal bright-light and sunglasses windows, and it also sets sleep-shift schedules, heat-prep and fluid targets in ml/kg, and plain-language "why this plan" notes. The team report flags who is adapting more slowly than the team, with reasons. Reports use an HTML/CSS template with inline SVG and export to US Letter PDFs. All data is fake and describes a fictional women's soccer team.
+
 ## Skills Demonstrated
 
 - Data cleaning and wrangling
@@ -56,10 +61,14 @@ A dynamic browser-based athlete monitoring report built with R, HTML, CSS, JavaS
 - Individualized athlete-facing reports with automated written feedback
 - Data visualization with Shiny, Plotly, Chart.js, and custom SVG
 - Web scraping and data preparation
+- Travel, jet lag, and heat acclimatization planning
+- Body clock estimation and individualized light-exposure scheduling
+- Multi-source athlete monitoring (sleep, wellness, hydration, menstrual cycle, heart rate, jump)
+- Print-ready HTML-to-PDF report generation
 
 ## Tools
 
-- **R**: dplyr, tidyr, stringr, readxl, janitor, readr, jsonlite, base64enc, plotly, Shiny
+- **R**: dplyr, tidyr, stringr, readxl, janitor, readr, jsonlite, base64enc, plotly, Shiny, chromote
 - **Python**: web scraping and data preparation
 - **Web**: HTML, CSS, JavaScript, Plotly.js, Chart.js
 
@@ -72,9 +81,10 @@ sports-science-portfolio/
 ├── 03-weekly-training-report/
 ├── 04-athlete-monitoring-dashboard/
 ├── 05-performance-data-scraping/
-├── 06-hsr-managment-dashboard/
+├── 06-hsr-management-dashboard/
 ├── 07-wellness-report/
-└── 08-dynamic-html-report/
+├── 08-dynamic-html-report/
+└── 09-travel-readiness-report/
 ```
 
 Each project folder contains:
